@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title> Project HTML ans CSS</title>
+    <style>
+div {
+    color:red;
+}
+
+body{
+    background-color:black;
+}
+
+h1{
+    color:aqua;
+}
+    </style>
+    </head>
+
+    <body>
+
+    <div>
+        <h2> Number One:</h2>
+        <input type="text" placeholder="Enter Number" id="one">
+
+        <h2>Number Two</h2>
+        <input type="text" placeholder="Enter NUmber" id="two">
+
+        <input onclick="answer()" type="submit" value="Add" >
+        
+    </div>
+    <h1 id="ans">print</h1>
+
+    <script>
+        function answer(){
+            var a1=document.getElementById("one").value;
+            var a2=document.getElementById("two").value;
+            var ans=parseInt(a1)+parseInt(a2);
+            document.getElementById("ans").innerHTML=ans;
+        }
+    </script>
+    
+</body>
+
+</htmle
